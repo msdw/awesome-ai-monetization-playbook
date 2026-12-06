@@ -120,3 +120,14 @@ sources:
     status: paused
     added_at: "2026-05-01"
     notes: Paused — no automated access; review manually once a month
+
+  github_francis1998_nexus_llm_router:
+    type: github
+    description: Drop-in LLM router and AI gateway for OpenAI Chat Completions (with
+      tool calling), Responses and Anthropic Messages APIs
+    url: https://github.com/Francis1998/nexus-llm-router
+    found_by_query: pricing strategy tools ai
+    frequency: weekly
+    status: candidate
+    stars: 122
+    added_at: '2026-12-06'
