@@ -1,1 +1,12 @@
-updates: []
+updates:
+- date: '2026-12-07T20:39:12.306115'
+  action: pricing_signal_discovery
+  signals_found: 1
+  signals:
+  - title: 'Show HN: VisualCI – Visual regression and snapshot testing for AI agents'
+    prices_observed:
+    - $29
+    - $15
+    source: https://visualci.com
+    type: observed_public_price
+    discovered_at: '2026-12-07T20:39:09.449840'
